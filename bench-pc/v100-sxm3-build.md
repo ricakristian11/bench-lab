@@ -19,7 +19,7 @@ Run a 32 GB datacenter GPU module in the bench PC for local AI models (target: a
 | Mains relay box: Digital Loggers IoT Relay | to buy (≈ $38–40) | Enclosed, 12 A breaker, trigger input 3–48 V DC. Switches the supply's mains from a low-voltage signal |
 | Heatsink that fits SXM3 | to find | Bare die and memory stack: spring-loaded screws, even pressure |
 | 2 × high-static-pressure PWM fans | to buy after the heatsink | Size them to the heatsink; check fan current against the header |
-| Printed fan shroud | to design | PETG or ASA, not PLA. Needs the 3D printer repaired first |
+| Printed fan shroud | to design | PETG or ASA (both owned), not PLA. Both printers are working |
 | Power cord + fork terminals for the supply | to buy if no spare | |
 
 ## Why a separate 48 V supply

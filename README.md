@@ -7,7 +7,7 @@ Related repos: `iot-lab` (home IoT + robotics), `garage-lab` (car).
 ## Case studies
 | Date | Device | Fault | Status | PDF |
 |---|---|---|---|---|
-| 2026-10-21 | [ELEGOO Centauri Carbon 3D printer](case-studies/2026-10-21-centauri-carbon-printhead-fault.md) | ErrorCode 103 / "Printhead anomaly detected" | open — replacement cable on the way | — |
+| 2026-10-21 | [ELEGOO Centauri Carbon 3D printer](case-studies/2026-10-21-centauri-carbon-printhead-fault.md) | ErrorCode 103 / "Printhead anomaly detected" | **closed 2026-11-11 — fixed.** The mainboard had failed; a donor unit's board cured it. The printhead cable, the usual suspect, tested fine | [PDF](case-studies/2026-10-21-centauri-carbon-printhead-fault.pdf) |
 | 2026-10-25 | [EVGA GTX 1070 SC Black](case-studies/2026-10-25-gtx-1070-sc-not-detected.md) | Not detected, no display, fans off | **closed 2026-11-23 — practice board.** Memory-supply MOSFET shorted, slot 12 V reached the memory rail; rail shorted with no single faulty part. Not economical; no parts ordered | [PDF](case-studies/2026-10-25-gtx-1070-sc-not-detected.pdf) |
 | 2026-10-25 | [Onkyo TX-SR393 AV receiver](case-studies/2026-10-25-onkyo-tx-sr393-no-power.md) | Dead: no lights, display or relay click | open — unplugged checks done (standby input path intact); tester arrived; **second in line: first power-up through the dim-bulb tester, lid on** | — |
 | 2026-11-09 | [Intel i9-10850K (used)](case-studies/2026-11-09-i9-10850k-multicore-instability.md) | Crashes under multi-core load | **closed 2026-11-15 — CPU defective (one physical core), replaced.** Same board, RAM and PSU pass every test with the replacement. Return not completed; defective CPU kept as a spare | [PDF](case-studies/2026-11-09-i9-10850k-multicore-instability.pdf) |
@@ -19,7 +19,7 @@ Each closed case study has two files: the **working log** (`.md`, written as the
 1. **RTX 3060**: Session 1 diagnostics (unpowered intake)
 2. **Onkyo TX-SR393**: Session 2, first power-up through the dim-bulb tester
 3. **RTX 2080 (probably a 2080 Ti)**: intake
-4. Whenever parts or the device are in hand: Centauri cable swap, Xbox 360 controller
+4. Whenever it's in hand: Xbox 360 controller
 5. **2 × Tesla V100 16 GB SXM2**: after everything above
 
 ### Queue (no case study yet)

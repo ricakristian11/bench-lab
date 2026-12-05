@@ -14,7 +14,7 @@
 | Screwdrivers / pry kit | Precision kit (Torx, security Torx, hex, Phillips, tri-wing, pentalobe) | Short 4 mm bits = low torque |
 | ESD strap | — | Clip to bare frame metal |
 | Heat gun | — | Heat shrink/adhesive only, not SMD work |
-| PCB preheater | Flat-plate bottom heater (model to fill in) | Bottom preheat for hot-air work on thick boards. Hot air alone could not release the GTX 1070's power MOSFET; with the plate it lifted cleanly |
+| PCB preheater | Soiiw 200×200 mm hot plate, 850 W | Bottom preheat for hot-air work on thick boards. Hot air alone could not release the GTX 1070's power MOSFET; with the plate it lifted cleanly |
 | Caliper | Digital | Thermal pad thickness, screw sizes, heatsink fin stacks |
 
 ## Consumables
